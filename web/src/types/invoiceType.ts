@@ -1,4 +1,4 @@
-export type IvoiceStatus = "paid" | "pending";
+export type InvoiceStatus = "paid" | "pending";
 
 interface Customer {
     id: number;
@@ -9,7 +9,7 @@ interface Customer {
 export interface Invoice {
   id: number;
   amount: number;
-  status: IvoiceStatus;
+  status: InvoiceStatus;
   issuedDate: string;
   dueDate: string;
   customers: Customer;
